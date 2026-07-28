@@ -1,10 +1,18 @@
 # Trade-Break Reconciliation & Exception Engine
 
+**[Live demo -> trade-break-recon-engine.streamlit.app](https://trade-break-recon-engine-gwmbmwnev2uphgwqrjst7j.streamlit.app/)**
+
+> Automated end-of-day reconciliation that matches an internal trade ledger against custodian confirmations, detects and classifies every break, and ranks exceptions by financial severity so a trade-support desk clears the riskiest ones first.
+
 An end-of-day reconciliation pipeline for a capital-markets **Operations / trade-support**
 desk. It matches an internal trade ledger against custodian / counterparty
 confirmations, detects and classifies **breaks (exceptions)**, ranks them by a
 notional-weighted **severity score**, and produces an **audit-ready exception
 report** plus an interactive dashboard.
+
+Built with Python (pandas), Streamlit, and pytest. On a 1,000-trade book it clears
+~90% straight through, surfaces the critical breaks (~$107M notional at risk) in
+under 3 seconds, and rejects malformed records at load.
 
 Built to mirror the daily workflow of a trade-support analyst: *ingest two sources,
 reject bad data at load, match, investigate breaks worst-first, and route each
