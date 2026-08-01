@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Generated run artifacts (recreated by run_pipeline.py)
+reports/
+
+# Personal notes - keep local, never publish
+HOW_TO_EXPLAIN_TO_RECRUITER.md
+GIT_COMMIT_PLAN.md
